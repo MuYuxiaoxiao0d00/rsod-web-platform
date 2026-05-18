@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.local
+data/
+uploads/
+results/
+storage/
+models/*.pt
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
