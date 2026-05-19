@@ -1,17 +1,76 @@
-.venv/
+# ==================================
+# Python 后端相关
+# ==================================
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+# 虚拟环境
 .env
-.env.local
-data/
-uploads/
-results/
-storage/
-models/*.pt
-.vscode/
-.idea/
-*.swp
-*.swo
+.venv
+env/
+venv/
+ENV/
+# ⽇志⽂件
 *.log
+logs/
+# ==================================
+# AI模型与数据相关（必须过滤！）
+# ==================================
+# 模型权重⽂件
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.weights
+*.ckpt
+# 数据集
+data/
+dataset/
+datasets/
+# 运⾏结果
+runs/
+static/annotated/
+static/videos/
+static/original/
+quarantine/
+# ==================================
+# Vue 前端相关
+# ==================================
+node_modules/
+.DS_Store
+dist/
+dist-ssr/
+*.local
+.npmrc
+# 编辑器临时⽂件
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+.sublime-*
+# 系统⽂件
+Thumbs.db
+.DS_Store
